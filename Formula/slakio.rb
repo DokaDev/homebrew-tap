@@ -5,23 +5,23 @@ class Slakio < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/DokaDev/slakio/releases/download/v0.0.33/slakio-v0.0.33-aarch64-apple-darwin.tar.gz"
-      sha256 "4e49ec0a533faf590608371a1c30c7625a93b63053837de7c6a30065f629f059"
+      url "https://github.com/DokaDev/slakio/releases/download/v0.0.34/slakio-v0.0.34-aarch64-apple-darwin.tar.gz"
+      sha256 "542f1060f359308794498294b844d8275c30c76586f8adb16f951d4e4f2b99b8"
     end
     on_intel do
-      url "https://github.com/DokaDev/slakio/releases/download/v0.0.33/slakio-v0.0.33-x86_64-apple-darwin.tar.gz"
-      sha256 "4f5a9a3ae7b620fa1baaf0ed63425f04f773ceafab7c81dd6e94d0e24900f493"
+      url "https://github.com/DokaDev/slakio/releases/download/v0.0.34/slakio-v0.0.34-x86_64-apple-darwin.tar.gz"
+      sha256 "b8cba39d81058348dc1a1aab66f058bee6aefe56de11ec6eca6a858f159ae3ea"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/DokaDev/slakio/releases/download/v0.0.33/slakio-v0.0.33-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "82ee0329a73c1d1418ac965301d9bef566f901d75e37f0d9ec361fc14c4e9ef2"
+      url "https://github.com/DokaDev/slakio/releases/download/v0.0.34/slakio-v0.0.34-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3301dc7ba88f18a10073af175dd6a0e47b9c5823b1a5dac18dd90a92e04328e1"
     end
     on_intel do
-      url "https://github.com/DokaDev/slakio/releases/download/v0.0.33/slakio-v0.0.33-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0e0f9be301ba4838c87c179d5640da2dc9cbe5ec06bd69738fd3365a92402d2a"
+      url "https://github.com/DokaDev/slakio/releases/download/v0.0.34/slakio-v0.0.34-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "819db5cba4699f0221102cfe947f9c927a3adcb116cbc47b5145854847aa1453"
     end
   end
 
