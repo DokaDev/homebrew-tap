@@ -5,23 +5,23 @@ class Datarig < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/DokaDev/datarig/releases/download/v0.48.1/datarig-v0.48.1-aarch64-apple-darwin.tar.gz"
-      sha256 "5a261afc931d74a5448099347bd77d729404354174e013dda5bf05ef5201a956"
+      url "https://github.com/DokaDev/datarig/releases/download/v0.49.0/datarig-v0.49.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8e3a8e19f6daf2bfe5b537ae3c68b4887e51960bd1d5d8e9b7e94e41b9039063"
     end
     on_intel do
-      url "https://github.com/DokaDev/datarig/releases/download/v0.48.1/datarig-v0.48.1-x86_64-apple-darwin.tar.gz"
-      sha256 "5703c7180ee67ab3554f27e747914afc3f176b76a4acb2e93182926037b8a83c"
+      url "https://github.com/DokaDev/datarig/releases/download/v0.49.0/datarig-v0.49.0-x86_64-apple-darwin.tar.gz"
+      sha256 "cbd2396e8c855410aab583ea61f5d147c69d6597aa7cd57d7b70359eef02a1ca"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/DokaDev/datarig/releases/download/v0.48.1/datarig-v0.48.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "702c8b65612eabfd43b35129204cfb6c0feedaeb236dbaec8c624e4f15e1259b"
+      url "https://github.com/DokaDev/datarig/releases/download/v0.49.0/datarig-v0.49.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4d81305299436f9571882d2b168f1d811dd3ecbe3c983f4714aa5672975842f0"
     end
     on_intel do
-      url "https://github.com/DokaDev/datarig/releases/download/v0.48.1/datarig-v0.48.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9c930451e4e4fe63e4a5bd68f97fd0e469dab8d1ad5904ac854abbce40fd40c7"
+      url "https://github.com/DokaDev/datarig/releases/download/v0.49.0/datarig-v0.49.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4c7d816433613f789de173643aae56a3cd9a26aefefc1a2688733a1103c19639"
     end
   end
 
