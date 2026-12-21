@@ -1,8 +1,8 @@
 class Anemo < Formula
   desc "Fans and temperatures of your Apple Silicon Mac, in the terminal"
   homepage "https://github.com/DokaDev/anemo"
-  url "https://github.com/DokaDev/anemo/releases/download/v0.2.0/anemo-v0.2.0-aarch64-apple-darwin.tar.gz"
-  sha256 "b98d914e0e09a131ee227e1ddcbdad2c56872e6d7cec979d77c0182d01f486d4"
+  url "https://github.com/DokaDev/anemo/releases/download/v0.3.0/anemo-v0.3.0-aarch64-apple-darwin.tar.gz"
+  sha256 "778dbebf98faeb9562b802a4a05dca42f0fa3e1089ecc4ac41cb4fa0dfaf2bbf"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :arm64
@@ -15,10 +15,11 @@ class Anemo < Formula
 
   def caveats
     <<~EOS
-      anemo reads fans and temperatures as you. To control the fans, run it as root:
-        sudo anemo
+      anemo controls the fans as root: it asks for your password, through sudo.
+      To only read fans and temperatures, with no password:
+        anemo --view
       If anemo is ever killed while it holds a fan, hand the fans back with:
-        sudo anemo --restore
+        anemo --restore
     EOS
   end
 
