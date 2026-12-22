@@ -1,8 +1,8 @@
 class Anemo < Formula
   desc "Fans and temperatures of your Apple Silicon Mac, in the terminal"
   homepage "https://github.com/DokaDev/anemo"
-  url "https://github.com/DokaDev/anemo/releases/download/v0.4.0/anemo-v0.4.0-aarch64-apple-darwin.tar.gz"
-  sha256 "875ff933e6be6dc429b0fe5527cc6db4443fe68eb7a81f07919c7e09ea1ea7be"
+  url "https://github.com/DokaDev/anemo/releases/download/v0.4.1/anemo-v0.4.1-aarch64-apple-darwin.tar.gz"
+  sha256 "c784418cd4b75c768b82e35cc3c3b92e20c110baf3e9fcc7ebe9b19c9136e0a0"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :arm64
