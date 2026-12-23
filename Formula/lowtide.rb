@@ -1,8 +1,8 @@
 class Lowtide < Formula
   desc "Memory pressure of your Mac, in a terminal pane a few rows high"
   homepage "https://github.com/DokaDev/lowtide"
-  url "https://github.com/DokaDev/lowtide/releases/download/v0.1.0/lowtide-v0.1.0-aarch64-apple-darwin.tar.gz"
-  sha256 "97480a4a114c11f8444de23540c3a0780a9dbb35d28006fb70be7aaddd4370f9"
+  url "https://github.com/DokaDev/lowtide/releases/download/v0.2.0/lowtide-v0.2.0-aarch64-apple-darwin.tar.gz"
+  sha256 "dcfc34b839cf6a99b67dfb8aa3cd9ee0d58ffe09646220b52468be7ae2874db2"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on arch: :arm64
